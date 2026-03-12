@@ -1,0 +1,26 @@
+{
+  "name": "mad-language",
+  "displayName": "MAD Language",
+  "description": "Syntax highlighting for MAD (Multi-Agent Description Language)",
+  "version": "1.0.0",
+  "publisher": "mad-lang",
+  "engines": { "vscode": "^1.74.0" },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "mad",
+        "aliases": ["MAD", "mad"],
+        "extensions": [".mad"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "mad",
+        "scopeName": "source.mad",
+        "path": "./syntaxes/mad.tmLanguage.json"
+      }
+    ]
+  }
+}

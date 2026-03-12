@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "MAD",
+  "scopeName": "source.mad",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#declaration-keywords" },
+    { "include": "#control-keywords" },
+    { "include": "#field-names" },
+    { "include": "#protocol-values" },
+    { "include": "#builtin-types" },
+    { "include": "#constants" },
+    { "include": "#operators" },
+    { "include": "#numbers" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.mad",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.mad",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "name": "string.quoted.double.mad",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        { "name": "constant.character.escape.mad", "match": "\\\\." }
+      ]
+    },
+    "declaration-keywords": {
+      "comment": "Top-level structural keywords — rendered as bold teal in most themes",
+      "name": "keyword.other.declaration.mad",
+      "match": "\\b(agent|team|pipeline|system|type|memory)\\b"
+    },
+    "control-keywords": {
+      "comment": "Control flow inside pipelines",
+      "name": "keyword.control.mad",
+      "match": "\\b(stage|gate|loop|until|if|then|else|goto|continue|retry|abort|integrate|pass|merge)\\b"
+    },
+    "field-names": {
+      "comment": "Field/property names inside declarations",
+      "name": "support.function.field.mad",
+      "match": "(?<=\\n|\\{|;)\\s*(model|role|tools|prompt|input|output|cost|members|protocol|pipelines|routes|default|metric|threshold|on_pass|on_fail|max_retry|on_exhaust|max_steps|max_rounds|rounds|strategy|backtrack|branching|evaluator|thought|action|observation|short_term|episodic|stream|router|repair_chain|commit|protected|audit|trigger|learner|extractor|targets|error_source|sentinel|restart|notify|workers|time_steps|social_graph|insight_type|watch|self_heal|evolve|moderator|order|aggregation|topics|schema|updates|manager|min_iters)(?=\\s*:)"
+    },
+    "protocol-values": {
+      "comment": "Built-in coordination protocol names",
+      "name": "variable.language.protocol.mad",
+      "match": "\\b(sequential|parallel|handoff|react|debate|role_play|blackboard|shared_state|group_chat|tree_search)\\b"
+    },
+    "builtin-types": {
+      "comment": "Primitive and generic types",
+      "name": "support.type.primitive.mad",
+      "match": "\\b(String|Int|Float|Bool|Any|Unit|List|Map|Option)\\b"
+    },
+    "constants": {
+      "comment": "Boolean literals and special values",
+      "name": "constant.language.mad",
+      "match": "\\b(true|false|done|light|standard|heavy|user|assistant|free_text|tool_call|tool_output|window|append_log|auto|manual|escalate|human)\\b"
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.pipeline.mad",
+          "match": ">>|->"
+        },
+        {
+          "name": "keyword.operator.comparison.mad",
+          "match": "==|!=|<=|>=|<(?!\\w)|(?<!\\w)>"
+        },
+        {
+          "name": "keyword.operator.logical.mad",
+          "match": "\\b(and|or|not)\\b"
+        },
+        {
+          "name": "keyword.operator.type.mad",
+          "match": "<|>"
+        }
+      ]
+    },
+    "numbers": {
+      "name": "constant.numeric.mad",
+      "match": "\\b[0-9]+(\\.[0-9]+)?\\b"
+    }
+  }
+}
