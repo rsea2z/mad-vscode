@@ -1,0 +1,105 @@
+{
+  "name": "MAD Dark",
+  "$schema": "vscode://schemas/color-theme",
+  "type": "dark",
+  "colors": {
+    "editor.background":               "#1E1E2E",
+    "editor.foreground":               "#CDD6F4",
+    "editorLineNumber.foreground":     "#45475A",
+    "editorLineNumber.activeForeground": "#BAC2DE",
+    "editor.lineHighlightBackground": "#313244",
+    "editor.selectionBackground":      "#45475A88",
+    "editorCursor.foreground":         "#F5C2E7",
+    "editorBracketMatch.background":   "#1ABC9C33",
+    "editorBracketMatch.border":       "#1ABC9C",
+    "editorIndentGuide.background1":   "#313244",
+    "editorIndentGuide.activeBackground1": "#585B70",
+    "titleBar.activeBackground":       "#181825",
+    "titleBar.activeForeground":       "#CDD6F4",
+    "statusBar.background":            "#1ABC9C",
+    "statusBar.foreground":            "#1E1E2E",
+    "activityBar.background":          "#181825",
+    "activityBar.foreground":          "#CDD6F4",
+    "sideBar.background":              "#181825",
+    "sideBar.foreground":              "#CDD6F4",
+    "tab.activeBackground":            "#1E1E2E",
+    "tab.inactiveBackground":          "#181825",
+    "tab.activeForeground":            "#CDD6F4",
+    "tab.inactiveForeground":          "#6C7086"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": ["comment", "comment.line", "comment.block"],
+      "settings": { "foreground": "#6C7086", "fontStyle": "italic" }
+    },
+    {
+      "name": "Strings",
+      "scope": "string.quoted.double.mad",
+      "settings": { "foreground": "#F9E2AF" }
+    },
+    {
+      "name": "Escape characters",
+      "scope": "constant.character.escape.mad",
+      "settings": { "foreground": "#FAB387" }
+    },
+
+    {
+      "name": "MAD — Declaration keywords (agent team pipeline system type memory)",
+      "scope": "keyword.other.declaration.mad",
+      "settings": { "foreground": "#1ABC9C", "fontStyle": "bold" }
+    },
+    {
+      "name": "MAD — Control flow (stage gate loop if goto)",
+      "scope": "keyword.control.mad",
+      "settings": { "foreground": "#F38BA8" }
+    },
+    {
+      "name": "MAD — Field names (model tools input output ...)",
+      "scope": "support.function.field.mad",
+      "settings": { "foreground": "#89B4FA" }
+    },
+    {
+      "name": "MAD — Coordination protocols (sequential handoff react ...)",
+      "scope": "variable.language.protocol.mad",
+      "settings": { "foreground": "#A6E3A1" }
+    },
+    {
+      "name": "MAD — Built-in types (String Bool List ...)",
+      "scope": "support.type.primitive.mad",
+      "settings": { "foreground": "#CBA6F7" }
+    },
+    {
+      "name": "MAD — Constants (true false done light heavy ...)",
+      "scope": "constant.language.mad",
+      "settings": { "foreground": "#FAB387" }
+    },
+    {
+      "name": "Numbers",
+      "scope": "constant.numeric.mad",
+      "settings": { "foreground": "#FAB387" }
+    },
+
+    {
+      "name": "MAD — Pipeline operators (>> ->)",
+      "scope": "keyword.operator.pipeline.mad",
+      "settings": { "foreground": "#89DCEB", "fontStyle": "bold" }
+    },
+    {
+      "name": "MAD — Comparison operators (== != < >)",
+      "scope": ["keyword.operator.comparison.mad", "keyword.operator.type.mad"],
+      "settings": { "foreground": "#F38BA8" }
+    },
+    {
+      "name": "MAD — Logical operators (and or not)",
+      "scope": "keyword.operator.logical.mad",
+      "settings": { "foreground": "#EBA0AC" }
+    },
+
+    {
+      "name": "Punctuation — braces brackets",
+      "scope": ["punctuation.definition", "meta.brace"],
+      "settings": { "foreground": "#BAC2DE" }
+    }
+  ]
+}

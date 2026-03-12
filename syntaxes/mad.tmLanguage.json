@@ -47,9 +47,9 @@
       "match": "\\b(stage|gate|loop|until|if|then|else|goto|continue|retry|abort|integrate|pass|merge)\\b"
     },
     "field-names": {
-      "comment": "Field/property names inside declarations",
+      "comment": "Field/property names inside declarations — matched by trailing colon",
       "name": "support.function.field.mad",
-      "match": "(?<=\\n|\\{|;)\\s*(model|role|tools|prompt|input|output|cost|members|protocol|pipelines|routes|default|metric|threshold|on_pass|on_fail|max_retry|on_exhaust|max_steps|max_rounds|rounds|strategy|backtrack|branching|evaluator|thought|action|observation|short_term|episodic|stream|router|repair_chain|commit|protected|audit|trigger|learner|extractor|targets|error_source|sentinel|restart|notify|workers|time_steps|social_graph|insight_type|watch|self_heal|evolve|moderator|order|aggregation|topics|schema|updates|manager|min_iters)(?=\\s*:)"
+      "match": "\\b(model|role|tools|prompt|input|output|cost|members|protocol|pipelines|routes|default|metric|threshold|on_pass|on_fail|max_retry|on_exhaust|max_steps|max_rounds|rounds|strategy|backtrack|branching|evaluator|thought|action|observation|short_term|episodic|stream|router|repair_chain|commit|protected|audit|trigger|learner|extractor|targets|error_source|sentinel|restart|notify|workers|time_steps|social_graph|insight_type|moderator|order|aggregation|topics|schema|updates|manager|min_iters|error_source|repair_chain)\\b(?=\\s*:)"
     },
     "protocol-values": {
       "comment": "Built-in coordination protocol names",
